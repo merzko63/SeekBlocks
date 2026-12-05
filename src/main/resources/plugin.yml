@@ -1,5 +1,5 @@
 name: SeekBlocks
-version: '1.0'
+version: '1.1'
 main: ru.seekblock.seekblocks.SeekBlocks
 api-version: '1.21'
 author: SeekBlock
